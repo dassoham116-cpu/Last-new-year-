@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080711">
+  <title>New Year 2027 • Wish Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main id="app">
+    <section id="generator" class="panel">
+      <div class="eyebrow"><span class="spark">✦</span> NEW YEAR 2027 • WISH STUDIO</div>
+      <h1 class="admin-title">Create a wish<br><em>worth remembering.</em></h1>
+      <p class="muted">Make a little New Year surprise for someone special.</p>
+      <label for="recipient">Recipient's name</label>
+      <input id="recipient" maxlength="50" placeholder="e.g. Aarav" autocomplete="off">
+      <label for="message">Your personal wish</label>
+      <textarea id="message" maxlength="500" rows="5" placeholder="Wishing you a year filled with happiness, success and unforgettable moments..."></textarea>
+      <button id="generate" class="gold-button full">Generate personal link <span>✦</span></button>
+      <div id="result" class="result hidden">
+        <span class="result-label">YOUR PERSONAL WISH LINK</span>
+        <div class="link-row"><input id="generated-link" readonly><button id="copy" class="copy-button">Copy</button></div>
+        <p id="copy-status" class="tiny">Anyone with this link can open your wish.</p>
+        <a id="preview" class="preview-link" target="_blank" rel="noopener">Preview wish ↗</a>
+      </div>
+      <p class="tiny footer-note">No account or database needed. Anyone can create a wish link.</p>
+    </section>
+
+    <section id="wish" class="wish-screen hidden">
+      <div class="top-mark"><span>✦</span> A NEW CHAPTER BEGINS <span>✦</span></div>
+      <div id="intro" class="intro">
+        <div class="orbit"><span>2027</span></div>
+        <p class="eyebrow">A LITTLE MOMENT, JUST FOR YOU</p>
+        <h1 class="hero-title">Something <em>beautiful</em><br>is on its way.</h1>
+        <p class="muted">Your New Year surprise is ready.</p>
+        <button id="reveal" class="gold-button reveal-button">Open your wish <span>→</span></button>
+      </div>
+      <div id="greeting" class="greeting hidden">
+        <p class="eyebrow">A MESSAGE MADE JUST FOR YOU</p>
+        <h1 class="hero-title">Happy New<br><em>Year</em> 2027</h1>
+        <div class="gold-line"></div>
+        <p class="to-label">DEAR <span id="to-name">FRIEND</span></p>
+        <p id="wish-message" class="wish-message"></p>
+        <p class="signature">With warm wishes <span>✦</span></p>
+        <a class="create-another" href="./">Create your own wish ↗</a>
+      </div>
+      <div id="not-found" class="intro hidden">
+        <div class="orbit"><span>2027</span></div>
+        <h1 class="hero-title">A wish is<br><em>waiting...</em></h1>
+        <p class="muted">This link looks incomplete. Ask the sender for the full wish link.</p>
+        <a class="create-another" href="./">Create a new wish ↗</a>
+      </div>
+      <div class="bottom-note">MAY YOUR YEAR SHINE BRIGHTER <span>✦</span></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
